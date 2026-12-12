@@ -1,0 +1,19 @@
+.library-tools,.timeline,.ai-panel,#meetingFields{margin-bottom:20px}
+.library-tools summary{cursor:pointer;font-weight:600}.library-tools>.row{margin-top:15px}
+.library-tools input[type=search]{width:100%;font:inherit;padding:10px;border:1px solid #c5d3cb;border-radius:8px;margin-top:8px}
+.search-result{display:block;width:100%;white-space:pre-wrap;text-align:left;margin-top:10px;overflow-wrap:anywhere}
+.field-caption{font-size:14px;color:#557363}.compare-toggle{display:block;margin:16px 0}
+.workspace{grid-template-columns:minmax(0,1fr)}.workspace.compare-mode{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#materialPanel{display:none;min-width:0}.compare-mode #materialPanel{display:block}.workspace .notes{grid-column:1/-1}
+.paper{min-width:0}.paper label{font-size:14px}.paper select{max-width:100%}
+#materialSelect{display:block;width:100%;margin:8px 0}.pdf-page{max-height:460px;overflow:auto;background:#e5ece7;margin-bottom:10px}
+#materialCanvas{max-width:100%;height:auto}#materialText{min-height:170px;border:1px solid #d6e1dc;border-radius:8px;padding:10px;max-height:420px}
+#meetingFields textarea{display:block;min-height:90px;border:1px solid #d6e1dc;border-radius:8px;padding:10px;margin:8px 0 16px}
+.line-row{display:flex;gap:8px;margin:12px 0;align-items:start}.line-row button:first-child{flex:1;text-align:left;overflow-wrap:anywhere}
+.cue{display:block;text-align:left;width:100%;border:0;border-bottom:1px solid #e5ece7;border-radius:0}
+#cueList{max-height:350px;overflow:auto}.timeline details{margin-top:18px}
+.ai-section{border-top:1px solid #d6e1dc;padding-top:14px;margin-top:14px}.ai-section p{white-space:pre-wrap;color:#294538}
+.ai-panel .row{align-items:end}.ai-panel label{display:flex;flex-direction:column;gap:5px}#aiStatus,#aiStale{color:#526d5d}
+@media(max-width:850px){.workspace.compare-mode{grid-template-columns:1fr}.line-row{flex-wrap:wrap}.paper{padding:18px}.row>*{max-width:100%}}
+
+#bookmarkText{display:block;width:100%;font:inherit;padding:10px;border:1px solid #c5d3cb;border-radius:8px;margin:10px 0 16px}
